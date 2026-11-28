@@ -1,0 +1,12 @@
+{
+  "verdict": "You lost traffic. Clicks per day fell 29%.",
+  "details": [
+    "The same weeks last year moved -3%, so the change beyond the usual season is about -26%.",
+    "The loss is concentrated in /guides/, which accounts for 64% of lost clicks across 6 pages. Compare that section with the rest of the site: content type, depth, freshness, who wrote it.",
+    "Biggest cause of lost clicks: ranking loss (63% of them). Average position dropped by a place or more. This is what a core update hit usually looks like.",
+    "Pages that gained added back 11% of what the losing pages lost."
+  ],
+  "period": "Rollout 2026-03-05 to 2026-03-19. Before: 2026-02-05 to 2026-03-04 (28 days). After: 2026-03-20 to 2026-04-16 (28 days).",
+  "clicks_change_pct": -0.2858053913512718,
+  "same_weeks_last_year_pct": -0.027897259432223133
+}

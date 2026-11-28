@@ -1,0 +1,921 @@
+date,page,query,clicks,impressions,position
+2026-01-29,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,118,3.24
+2026-01-29,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,88,3.18
+2026-01-29,https://www.example.com/shop/tents/,buy tent online,25,120,2.15
+2026-01-29,https://www.example.com/shop/tents/,pinequill tents,14,66,2.11
+2026-01-29,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,28,126,1.98
+2026-01-29,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,63,1.68
+2026-01-29,https://www.example.com/,pinequill,28,100,1.39
+2026-01-29,https://www.example.com/,pinequill outdoor,27,81,0.93
+2026-01-29,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,143,4.68
+2026-01-29,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,80,4.47
+2026-01-30,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,104,2.91
+2026-01-30,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,76,2.94
+2026-01-30,https://www.example.com/shop/tents/,buy tent online,23,105,1.95
+2026-01-30,https://www.example.com/shop/tents/,pinequill tents,13,61,2.08
+2026-01-30,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,26,117,2.01
+2026-01-30,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,17,76,1.88
+2026-01-30,https://www.example.com/,pinequill,34,120,1.3
+2026-01-30,https://www.example.com/,pinequill outdoor,23,74,1.07
+2026-01-30,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,144,4.7
+2026-01-30,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,85,4.52
+2026-01-31,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,111,3.04
+2026-01-31,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,69,2.94
+2026-01-31,https://www.example.com/shop/tents/,buy tent online,29,133,2.04
+2026-01-31,https://www.example.com/shop/tents/,pinequill tents,18,85,2.03
+2026-01-31,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,31,142,2.01
+2026-01-31,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,15,60,1.63
+2026-01-31,https://www.example.com/,pinequill,42,140,1.18
+2026-01-31,https://www.example.com/,pinequill outdoor,27,89,1.14
+2026-01-31,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,100,4.48
+2026-01-31,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,83,4.26
+2026-02-01,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,14,100,3.1
+2026-02-01,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,89,3.35
+2026-02-01,https://www.example.com/shop/tents/,buy tent online,23,102,1.95
+2026-02-01,https://www.example.com/shop/tents/,pinequill tents,15,63,1.84
+2026-02-01,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,34,134,1.61
+2026-02-01,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,77,1.77
+2026-02-01,https://www.example.com/,pinequill,30,105,1.34
+2026-02-01,https://www.example.com/,pinequill outdoor,18,64,1.29
+2026-02-01,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,102,4.35
+2026-02-01,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,66,4.26
+2026-02-02,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,19,143,3.38
+2026-02-02,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,9,69,3.43
+2026-02-02,https://www.example.com/shop/tents/,buy tent online,23,106,2.04
+2026-02-02,https://www.example.com/shop/tents/,pinequill tents,18,86,2.19
+2026-02-02,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,21,101,2.09
+2026-02-02,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,66,1.65
+2026-02-02,https://www.example.com/,pinequill,41,133,1.1
+2026-02-02,https://www.example.com/,pinequill outdoor,23,69,0.94
+2026-02-02,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,100,4.45
+2026-02-02,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,67,4.46
+2026-02-03,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,114,3.17
+2026-02-03,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,89,3.19
+2026-02-03,https://www.example.com/shop/tents/,buy tent online,24,124,2.32
+2026-02-03,https://www.example.com/shop/tents/,pinequill tents,15,65,1.89
+2026-02-03,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,31,140,1.99
+2026-02-03,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,17,67,1.61
+2026-02-03,https://www.example.com/,pinequill,35,131,1.46
+2026-02-03,https://www.example.com/,pinequill outdoor,18,66,1.47
+2026-02-03,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,138,4.46
+2026-02-03,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,73,4.16
+2026-02-04,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,12,98,3.48
+2026-02-04,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,9,67,3.32
+2026-02-04,https://www.example.com/shop/tents/,buy tent online,21,108,2.29
+2026-02-04,https://www.example.com/shop/tents/,pinequill tents,17,78,1.98
+2026-02-04,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,23,104,1.93
+2026-02-04,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,62,1.64
+2026-02-04,https://www.example.com/,pinequill,34,123,1.41
+2026-02-04,https://www.example.com/,pinequill outdoor,24,78,1.07
+2026-02-04,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,140,4.22
+2026-02-04,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,60,4.26
+2026-02-05,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,18,117,2.94
+2026-02-05,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,9,65,3.12
+2026-02-05,https://www.example.com/shop/tents/,buy tent online,28,123,1.88
+2026-02-05,https://www.example.com/shop/tents/,pinequill tents,14,71,2.33
+2026-02-05,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,33,143,1.89
+2026-02-05,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,19,81,1.85
+2026-02-05,https://www.example.com/,pinequill,34,103,0.92
+2026-02-05,https://www.example.com/,pinequill outdoor,16,61,1.45
+2026-02-05,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,130,4.68
+2026-02-05,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,61,4.48
+2026-02-06,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,119,3.34
+2026-02-06,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,9,70,3.5
+2026-02-06,https://www.example.com/shop/tents/,buy tent online,21,100,2.13
+2026-02-06,https://www.example.com/shop/tents/,pinequill tents,16,82,2.34
+2026-02-06,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,30,131,1.92
+2026-02-06,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,84,2.05
+2026-02-06,https://www.example.com/,pinequill,32,113,1.31
+2026-02-06,https://www.example.com/,pinequill outdoor,24,87,1.42
+2026-02-06,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,116,4.57
+2026-02-06,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,86,4.44
+2026-02-07,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,18,126,3.13
+2026-02-07,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,77,3.27
+2026-02-07,https://www.example.com/shop/tents/,buy tent online,20,100,2.18
+2026-02-07,https://www.example.com/shop/tents/,pinequill tents,17,90,2.33
+2026-02-07,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,32,131,1.73
+2026-02-07,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,19,82,1.85
+2026-02-07,https://www.example.com/,pinequill,32,117,1.4
+2026-02-07,https://www.example.com/,pinequill outdoor,18,63,1.35
+2026-02-07,https://www.example.com/reviews/best-budget-tents/,best budget tent,8,97,4.46
+2026-02-07,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,74,4.24
+2026-02-08,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,18,130,3.2
+2026-02-08,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,78,3.45
+2026-02-08,https://www.example.com/shop/tents/,buy tent online,25,108,1.81
+2026-02-08,https://www.example.com/shop/tents/,pinequill tents,14,69,2.21
+2026-02-08,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,27,106,1.6
+2026-02-08,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,20,87,1.9
+2026-02-08,https://www.example.com/,pinequill,32,117,1.44
+2026-02-08,https://www.example.com/,pinequill outdoor,20,70,1.3
+2026-02-08,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,106,4.36
+2026-02-08,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,84,4.65
+2026-02-09,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,20,138,3.13
+2026-02-09,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,77,3.09
+2026-02-09,https://www.example.com/shop/tents/,buy tent online,22,103,2.1
+2026-02-09,https://www.example.com/shop/tents/,pinequill tents,17,85,2.31
+2026-02-09,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,28,130,2.07
+2026-02-09,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,17,68,1.6
+2026-02-09,https://www.example.com/,pinequill,37,118,1.07
+2026-02-09,https://www.example.com/,pinequill outdoor,20,66,1.15
+2026-02-09,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,126,4.4
+2026-02-09,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,69,4.6
+2026-02-10,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,20,143,3.17
+2026-02-10,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,62,2.92
+2026-02-10,https://www.example.com/shop/tents/,buy tent online,32,138,1.82
+2026-02-10,https://www.example.com/shop/tents/,pinequill tents,17,81,2.14
+2026-02-10,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,25,111,1.97
+2026-02-10,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,61,1.58
+2026-02-10,https://www.example.com/,pinequill,39,118,0.91
+2026-02-10,https://www.example.com/,pinequill outdoor,27,85,1.04
+2026-02-10,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,103,4.13
+2026-02-10,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,79,4.37
+2026-02-11,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,17,126,3.29
+2026-02-11,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,84,3.48
+2026-02-11,https://www.example.com/shop/tents/,buy tent online,29,129,1.92
+2026-02-11,https://www.example.com/shop/tents/,pinequill tents,17,74,1.91
+2026-02-11,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,23,97,1.78
+2026-02-11,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,21,81,1.61
+2026-02-11,https://www.example.com/,pinequill,33,109,1.11
+2026-02-11,https://www.example.com/,pinequill outdoor,24,81,1.21
+2026-02-11,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,125,4.55
+2026-02-11,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,72,4.58
+2026-02-12,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,21,139,2.95
+2026-02-12,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,88,3.33
+2026-02-12,https://www.example.com/shop/tents/,buy tent online,22,102,2.07
+2026-02-12,https://www.example.com/shop/tents/,pinequill tents,15,79,2.35
+2026-02-12,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,26,114,1.84
+2026-02-12,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,19,86,1.98
+2026-02-12,https://www.example.com/,pinequill,42,141,1.18
+2026-02-12,https://www.example.com/,pinequill outdoor,25,80,1.02
+2026-02-12,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,131,4.59
+2026-02-12,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,79,4.53
+2026-02-13,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,13,106,3.44
+2026-02-13,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,89,3.49
+2026-02-13,https://www.example.com/shop/tents/,buy tent online,24,122,2.27
+2026-02-13,https://www.example.com/shop/tents/,pinequill tents,13,70,2.35
+2026-02-13,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,33,137,1.71
+2026-02-13,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,15,62,1.76
+2026-02-13,https://www.example.com/,pinequill,34,122,1.36
+2026-02-13,https://www.example.com/,pinequill outdoor,25,75,0.92
+2026-02-13,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,135,4.14
+2026-02-13,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,84,4.2
+2026-02-14,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,15,112,3.37
+2026-02-14,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,64,2.99
+2026-02-14,https://www.example.com/shop/tents/,buy tent online,24,121,2.23
+2026-02-14,https://www.example.com/shop/tents/,pinequill tents,17,85,2.21
+2026-02-14,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,33,141,1.8
+2026-02-14,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,23,88,1.55
+2026-02-14,https://www.example.com/,pinequill,32,107,1.22
+2026-02-14,https://www.example.com/,pinequill outdoor,19,69,1.34
+2026-02-14,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,127,4.41
+2026-02-14,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,85,4.44
+2026-02-15,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,111,3.13
+2026-02-15,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,85,3.44
+2026-02-15,https://www.example.com/shop/tents/,buy tent online,21,106,2.31
+2026-02-15,https://www.example.com/shop/tents/,pinequill tents,19,89,2.11
+2026-02-15,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,31,124,1.62
+2026-02-15,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,76,1.8
+2026-02-15,https://www.example.com/,pinequill,41,125,0.92
+2026-02-15,https://www.example.com/,pinequill outdoor,26,89,1.21
+2026-02-15,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,115,4.58
+2026-02-15,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,77,4.39
+2026-02-16,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,20,129,2.94
+2026-02-16,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,76,3.15
+2026-02-16,https://www.example.com/shop/tents/,buy tent online,27,142,2.35
+2026-02-16,https://www.example.com/shop/tents/,pinequill tents,14,68,2.08
+2026-02-16,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,24,102,1.76
+2026-02-16,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,84,2.04
+2026-02-16,https://www.example.com/,pinequill,37,119,1.09
+2026-02-16,https://www.example.com/,pinequill outdoor,19,66,1.27
+2026-02-16,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,140,4.18
+2026-02-16,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,83,4.11
+2026-02-17,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,15,105,3.04
+2026-02-17,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,81,3.09
+2026-02-17,https://www.example.com/shop/tents/,buy tent online,23,113,2.17
+2026-02-17,https://www.example.com/shop/tents/,pinequill tents,13,63,2.24
+2026-02-17,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,24,102,1.81
+2026-02-17,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,17,68,1.62
+2026-02-17,https://www.example.com/,pinequill,36,121,1.16
+2026-02-17,https://www.example.com/,pinequill outdoor,21,71,1.15
+2026-02-17,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,121,4.2
+2026-02-17,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,66,4.48
+2026-02-18,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,17,127,3.22
+2026-02-18,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,86,3.27
+2026-02-18,https://www.example.com/shop/tents/,buy tent online,31,137,1.94
+2026-02-18,https://www.example.com/shop/tents/,pinequill tents,16,82,2.29
+2026-02-18,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,34,139,1.69
+2026-02-18,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,15,69,2.05
+2026-02-18,https://www.example.com/,pinequill,28,106,1.5
+2026-02-18,https://www.example.com/,pinequill outdoor,28,87,0.98
+2026-02-18,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,107,4.54
+2026-02-18,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,68,4.16
+2026-02-19,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,19,136,3.15
+2026-02-19,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,13,84,2.98
+2026-02-19,https://www.example.com/shop/tents/,buy tent online,23,115,2.21
+2026-02-19,https://www.example.com/shop/tents/,pinequill tents,14,61,1.92
+2026-02-19,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,28,129,2.05
+2026-02-19,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,23,89,1.57
+2026-02-19,https://www.example.com/,pinequill,34,120,1.35
+2026-02-19,https://www.example.com/,pinequill outdoor,21,75,1.31
+2026-02-19,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,105,4.14
+2026-02-19,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,63,4.12
+2026-02-20,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,17,122,3.21
+2026-02-20,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,77,2.99
+2026-02-20,https://www.example.com/shop/tents/,buy tent online,24,105,1.92
+2026-02-20,https://www.example.com/shop/tents/,pinequill tents,16,85,2.39
+2026-02-20,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,36,140,1.56
+2026-02-20,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,13,62,2.07
+2026-02-20,https://www.example.com/,pinequill,33,118,1.36
+2026-02-20,https://www.example.com/,pinequill outdoor,21,70,1.18
+2026-02-20,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,121,4.36
+2026-02-20,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,78,4.11
+2026-02-21,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,17,130,3.41
+2026-02-21,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,9,65,3.17
+2026-02-21,https://www.example.com/shop/tents/,buy tent online,28,130,2.04
+2026-02-21,https://www.example.com/shop/tents/,pinequill tents,15,66,1.9
+2026-02-21,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,32,121,1.51
+2026-02-21,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,19,87,1.98
+2026-02-21,https://www.example.com/,pinequill,36,130,1.42
+2026-02-21,https://www.example.com/,pinequill outdoor,24,79,1.14
+2026-02-21,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,125,4.4
+2026-02-21,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,89,4.58
+2026-02-22,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,14,108,3.45
+2026-02-22,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,82,3.37
+2026-02-22,https://www.example.com/shop/tents/,buy tent online,29,134,2.04
+2026-02-22,https://www.example.com/shop/tents/,pinequill tents,17,86,2.33
+2026-02-22,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,29,129,1.96
+2026-02-22,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,20,83,1.74
+2026-02-22,https://www.example.com/,pinequill,43,131,0.94
+2026-02-22,https://www.example.com/,pinequill outdoor,21,70,1.18
+2026-02-22,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,97,4.31
+2026-02-22,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,79,4.47
+2026-02-23,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,13,107,3.47
+2026-02-23,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,80,3.1
+2026-02-23,https://www.example.com/shop/tents/,buy tent online,26,127,2.14
+2026-02-23,https://www.example.com/shop/tents/,pinequill tents,16,75,2.03
+2026-02-23,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,33,144,1.89
+2026-02-23,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,81,1.96
+2026-02-23,https://www.example.com/,pinequill,47,143,0.91
+2026-02-23,https://www.example.com/,pinequill outdoor,22,78,1.34
+2026-02-23,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,108,4.34
+2026-02-23,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,62,4.22
+2026-02-24,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,17,114,2.96
+2026-02-24,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,9,68,3.44
+2026-02-24,https://www.example.com/shop/tents/,buy tent online,25,120,2.1
+2026-02-24,https://www.example.com/shop/tents/,pinequill tents,18,88,2.14
+2026-02-24,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,33,144,1.88
+2026-02-24,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,22,84,1.55
+2026-02-24,https://www.example.com/,pinequill,35,125,1.36
+2026-02-24,https://www.example.com/,pinequill outdoor,16,61,1.46
+2026-02-24,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,104,4.38
+2026-02-24,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,65,4.4
+2026-02-25,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,19,125,2.94
+2026-02-25,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,88,3.15
+2026-02-25,https://www.example.com/shop/tents/,buy tent online,25,119,2.16
+2026-02-25,https://www.example.com/shop/tents/,pinequill tents,15,70,1.97
+2026-02-25,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,30,127,1.84
+2026-02-25,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,69,1.93
+2026-02-25,https://www.example.com/,pinequill,36,110,0.91
+2026-02-25,https://www.example.com/,pinequill outdoor,22,67,0.93
+2026-02-25,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,104,4.55
+2026-02-25,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,72,4.64
+2026-02-26,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,20,132,2.93
+2026-02-26,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,90,3.47
+2026-02-26,https://www.example.com/shop/tents/,buy tent online,19,98,2.34
+2026-02-26,https://www.example.com/shop/tents/,pinequill tents,15,71,2.09
+2026-02-26,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,36,143,1.65
+2026-02-26,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,76,2.06
+2026-02-26,https://www.example.com/,pinequill,39,131,1.18
+2026-02-26,https://www.example.com/,pinequill outdoor,25,89,1.39
+2026-02-26,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,125,4.17
+2026-02-26,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,79,4.37
+2026-02-27,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,106,2.93
+2026-02-27,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,76,2.97
+2026-02-27,https://www.example.com/shop/tents/,buy tent online,23,114,2.2
+2026-02-27,https://www.example.com/shop/tents/,pinequill tents,16,72,1.96
+2026-02-27,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,30,124,1.75
+2026-02-27,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,19,83,1.82
+2026-02-27,https://www.example.com/,pinequill,39,144,1.47
+2026-02-27,https://www.example.com/,pinequill outdoor,26,82,1.04
+2026-02-27,https://www.example.com/reviews/best-budget-tents/,best budget tent,8,101,4.64
+2026-02-27,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,84,4.47
+2026-02-28,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,17,113,3.06
+2026-02-28,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,81,3.24
+2026-02-28,https://www.example.com/shop/tents/,buy tent online,25,120,2.18
+2026-02-28,https://www.example.com/shop/tents/,pinequill tents,18,80,1.91
+2026-02-28,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,23,108,2.09
+2026-02-28,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,19,87,2.03
+2026-02-28,https://www.example.com/,pinequill,32,98,0.94
+2026-02-28,https://www.example.com/,pinequill outdoor,21,68,1.16
+2026-02-28,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,126,4.16
+2026-02-28,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,76,4.14
+2026-03-01,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,13,100,3.31
+2026-03-01,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,77,3.28
+2026-03-01,https://www.example.com/shop/tents/,buy tent online,23,109,2.09
+2026-03-01,https://www.example.com/shop/tents/,pinequill tents,14,63,2.01
+2026-03-01,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,29,132,2.0
+2026-03-01,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,62,1.57
+2026-03-01,https://www.example.com/,pinequill,39,135,1.27
+2026-03-01,https://www.example.com/,pinequill outdoor,26,83,1.03
+2026-03-01,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,116,4.25
+2026-03-01,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,84,4.32
+2026-03-02,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,16,127,3.49
+2026-03-02,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,70,3.23
+2026-03-02,https://www.example.com/shop/tents/,buy tent online,24,125,2.35
+2026-03-02,https://www.example.com/shop/tents/,pinequill tents,15,69,2.02
+2026-03-02,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,22,101,2.03
+2026-03-02,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,62,1.55
+2026-03-02,https://www.example.com/,pinequill,37,123,1.19
+2026-03-02,https://www.example.com/,pinequill outdoor,25,81,1.08
+2026-03-02,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,133,4.15
+2026-03-02,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,66,4.5
+2026-03-03,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,15,100,3.08
+2026-03-03,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,11,82,3.32
+2026-03-03,https://www.example.com/shop/tents/,buy tent online,24,103,1.89
+2026-03-03,https://www.example.com/shop/tents/,pinequill tents,13,67,2.24
+2026-03-03,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,29,114,1.57
+2026-03-03,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,19,81,1.84
+2026-03-03,https://www.example.com/,pinequill,38,140,1.46
+2026-03-03,https://www.example.com/,pinequill outdoor,26,87,1.16
+2026-03-03,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,135,4.28
+2026-03-03,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,70,4.34
+2026-03-04,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,18,141,3.44
+2026-03-04,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,67,3.12
+2026-03-04,https://www.example.com/shop/tents/,buy tent online,23,106,2.02
+2026-03-04,https://www.example.com/shop/tents/,pinequill tents,14,67,2.03
+2026-03-04,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,24,105,1.84
+2026-03-04,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,20,84,1.82
+2026-03-04,https://www.example.com/,pinequill,40,136,1.24
+2026-03-04,https://www.example.com/,pinequill outdoor,18,65,1.36
+2026-03-04,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,138,4.27
+2026-03-04,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,61,4.41
+2026-03-05,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,17,122,3.24
+2026-03-05,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,12,89,3.29
+2026-03-05,https://www.example.com/shop/tents/,buy tent online,29,123,1.84
+2026-03-05,https://www.example.com/shop/tents/,pinequill tents,14,69,2.27
+2026-03-05,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,26,100,1.55
+2026-03-05,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,82,2.04
+2026-03-05,https://www.example.com/,pinequill,29,100,1.28
+2026-03-05,https://www.example.com/,pinequill outdoor,18,64,1.35
+2026-03-05,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,127,4.25
+2026-03-05,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,67,4.56
+2026-03-06,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,15,121,3.57
+2026-03-06,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,72,3.32
+2026-03-06,https://www.example.com/shop/tents/,buy tent online,26,128,2.2
+2026-03-06,https://www.example.com/shop/tents/,pinequill tents,14,67,2.12
+2026-03-06,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,29,131,1.92
+2026-03-06,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,20,87,1.75
+2026-03-06,https://www.example.com/,pinequill,39,136,1.3
+2026-03-06,https://www.example.com/,pinequill outdoor,24,86,1.38
+2026-03-06,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,136,4.63
+2026-03-06,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,89,4.48
+2026-03-07,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,14,121,3.75
+2026-03-07,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,10,84,3.58
+2026-03-07,https://www.example.com/shop/tents/,buy tent online,23,102,1.89
+2026-03-07,https://www.example.com/shop/tents/,pinequill tents,14,72,2.39
+2026-03-07,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,27,114,1.6
+2026-03-07,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,15,66,1.75
+2026-03-07,https://www.example.com/,pinequill,29,110,1.48
+2026-03-07,https://www.example.com/,pinequill outdoor,19,62,1.09
+2026-03-07,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,102,4.49
+2026-03-07,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,83,4.21
+2026-03-08,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,11,99,3.82
+2026-03-08,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,8,78,4.09
+2026-03-08,https://www.example.com/shop/tents/,buy tent online,20,85,1.87
+2026-03-08,https://www.example.com/shop/tents/,pinequill tents,13,57,1.93
+2026-03-08,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,22,107,1.93
+2026-03-08,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,78,1.63
+2026-03-08,https://www.example.com/,pinequill,33,105,1.07
+2026-03-08,https://www.example.com/,pinequill outdoor,18,65,1.35
+2026-03-08,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,111,4.43
+2026-03-08,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,85,4.39
+2026-03-09,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,10,109,4.29
+2026-03-09,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,9,87,3.96
+2026-03-09,https://www.example.com/shop/tents/,buy tent online,20,103,2.37
+2026-03-09,https://www.example.com/shop/tents/,pinequill tents,14,63,1.93
+2026-03-09,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,18,98,2.07
+2026-03-09,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,18,84,1.73
+2026-03-09,https://www.example.com/,pinequill,36,121,1.21
+2026-03-09,https://www.example.com/,pinequill outdoor,18,68,1.49
+2026-03-09,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,128,4.24
+2026-03-09,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,60,4.38
+2026-03-10,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,10,114,4.45
+2026-03-10,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,7,81,4.34
+2026-03-10,https://www.example.com/shop/tents/,buy tent online,20,86,1.89
+2026-03-10,https://www.example.com/shop/tents/,pinequill tents,13,58,1.96
+2026-03-10,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,27,138,1.81
+2026-03-10,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,14,79,2.1
+2026-03-10,https://www.example.com/,pinequill,32,109,1.22
+2026-03-10,https://www.example.com/,pinequill outdoor,18,65,1.36
+2026-03-10,https://www.example.com/reviews/best-budget-tents/,best budget tent,8,96,4.59
+2026-03-10,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,85,4.59
+2026-03-11,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,9,100,4.35
+2026-03-11,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,8,81,4.24
+2026-03-11,https://www.example.com/shop/tents/,buy tent online,20,96,2.08
+2026-03-11,https://www.example.com/shop/tents/,pinequill tents,15,72,2.15
+2026-03-11,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,27,137,1.68
+2026-03-11,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,16,84,1.75
+2026-03-11,https://www.example.com/,pinequill,46,140,0.95
+2026-03-11,https://www.example.com/,pinequill outdoor,27,85,1.03
+2026-03-11,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,122,4.42
+2026-03-11,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,65,4.6
+2026-03-12,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,9,111,4.59
+2026-03-12,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,5,62,4.58
+2026-03-12,https://www.example.com/shop/tents/,buy tent online,19,93,2.23
+2026-03-12,https://www.example.com/shop/tents/,pinequill tents,11,56,2.21
+2026-03-12,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,19,101,1.74
+2026-03-12,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,12,74,2.08
+2026-03-12,https://www.example.com/,pinequill,39,136,1.29
+2026-03-12,https://www.example.com/,pinequill outdoor,18,60,1.13
+2026-03-12,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,130,4.24
+2026-03-12,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,77,4.37
+2026-03-13,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,97,5.21
+2026-03-13,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,6,84,4.74
+2026-03-13,https://www.example.com/shop/tents/,buy tent online,21,97,1.97
+2026-03-13,https://www.example.com/shop/tents/,pinequill tents,11,55,2.12
+2026-03-13,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,20,110,1.7
+2026-03-13,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,12,72,1.9
+2026-03-13,https://www.example.com/,pinequill,34,108,1.02
+2026-03-13,https://www.example.com/,pinequill outdoor,25,82,1.1
+2026-03-13,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,141,4.44
+2026-03-13,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,82,4.3
+2026-03-14,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,10,136,4.88
+2026-03-14,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,5,64,4.89
+2026-03-14,https://www.example.com/shop/tents/,buy tent online,19,97,2.22
+2026-03-14,https://www.example.com/shop/tents/,pinequill tents,11,49,2.04
+2026-03-14,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,22,136,1.86
+2026-03-14,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,63,1.64
+2026-03-14,https://www.example.com/,pinequill,34,104,0.97
+2026-03-14,https://www.example.com/,pinequill outdoor,24,72,0.94
+2026-03-14,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,140,4.36
+2026-03-14,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,75,4.49
+2026-03-15,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,8,133,5.54
+2026-03-15,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,5,72,5.24
+2026-03-15,https://www.example.com/shop/tents/,buy tent online,20,85,1.81
+2026-03-15,https://www.example.com/shop/tents/,pinequill tents,11,53,2.22
+2026-03-15,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,21,143,1.97
+2026-03-15,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,13,80,1.87
+2026-03-15,https://www.example.com/,pinequill,30,97,1.1
+2026-03-15,https://www.example.com/,pinequill outdoor,20,70,1.29
+2026-03-15,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,101,4.33
+2026-03-15,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,75,4.57
+2026-03-16,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,8,136,5.62
+2026-03-16,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,65,5.72
+2026-03-16,https://www.example.com/shop/tents/,buy tent online,21,100,2.13
+2026-03-16,https://www.example.com/shop/tents/,pinequill tents,11,51,2.1
+2026-03-16,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,103,1.93
+2026-03-16,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,14,90,1.81
+2026-03-16,https://www.example.com/,pinequill,36,130,1.4
+2026-03-16,https://www.example.com/,pinequill outdoor,18,66,1.47
+2026-03-16,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,126,4.22
+2026-03-16,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,62,4.25
+2026-03-17,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,124,5.89
+2026-03-17,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,70,6.03
+2026-03-17,https://www.example.com/shop/tents/,buy tent online,17,80,2.08
+2026-03-17,https://www.example.com/shop/tents/,pinequill tents,9,45,2.38
+2026-03-17,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,103,2.04
+2026-03-17,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,76,1.84
+2026-03-17,https://www.example.com/,pinequill,38,123,1.06
+2026-03-17,https://www.example.com/,pinequill outdoor,23,87,1.5
+2026-03-17,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,135,4.46
+2026-03-17,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,64,4.59
+2026-03-18,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,110,6.22
+2026-03-18,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,67,6.03
+2026-03-18,https://www.example.com/shop/tents/,buy tent online,21,94,1.91
+2026-03-18,https://www.example.com/shop/tents/,pinequill tents,12,53,1.85
+2026-03-18,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,98,1.61
+2026-03-18,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,90,2.06
+2026-03-18,https://www.example.com/,pinequill,40,128,1.08
+2026-03-18,https://www.example.com/,pinequill outdoor,22,80,1.34
+2026-03-18,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,114,4.46
+2026-03-18,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,84,4.11
+2026-03-19,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,106,6.18
+2026-03-19,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,64,6.13
+2026-03-19,https://www.example.com/shop/tents/,buy tent online,19,84,1.9
+2026-03-19,https://www.example.com/shop/tents/,pinequill tents,12,52,1.96
+2026-03-19,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,123,1.7
+2026-03-19,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,79,1.52
+2026-03-19,https://www.example.com/,pinequill,41,128,0.99
+2026-03-19,https://www.example.com/,pinequill outdoor,26,89,1.26
+2026-03-19,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,119,4.35
+2026-03-19,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,79,4.51
+2026-03-20,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,132,6.35
+2026-03-20,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,75,6.5
+2026-03-20,https://www.example.com/shop/tents/,buy tent online,18,93,2.31
+2026-03-20,https://www.example.com/shop/tents/,pinequill tents,10,49,2.06
+2026-03-20,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,123,2.04
+2026-03-20,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,76,1.82
+2026-03-20,https://www.example.com/,pinequill,32,117,1.44
+2026-03-20,https://www.example.com/,pinequill outdoor,23,70,0.93
+2026-03-20,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,131,4.64
+2026-03-20,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,82,4.46
+2026-03-21,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,132,6.08
+2026-03-21,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,78,5.94
+2026-03-21,https://www.example.com/shop/tents/,buy tent online,15,69,2.07
+2026-03-21,https://www.example.com/shop/tents/,pinequill tents,11,51,2.04
+2026-03-21,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,12,98,1.92
+2026-03-21,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,76,1.64
+2026-03-21,https://www.example.com/,pinequill,34,111,1.14
+2026-03-21,https://www.example.com/,pinequill outdoor,22,67,0.94
+2026-03-21,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,140,4.68
+2026-03-21,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,80,4.62
+2026-03-22,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,116,6.38
+2026-03-22,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,67,6.35
+2026-03-22,https://www.example.com/shop/tents/,buy tent online,16,84,2.34
+2026-03-22,https://www.example.com/shop/tents/,pinequill tents,8,43,2.28
+2026-03-22,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,13,102,1.82
+2026-03-22,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,13,89,1.5
+2026-03-22,https://www.example.com/,pinequill,34,108,1.08
+2026-03-22,https://www.example.com/,pinequill outdoor,23,70,0.94
+2026-03-22,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,139,4.59
+2026-03-22,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,72,4.31
+2026-03-23,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,124,5.93
+2026-03-23,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,2,61,6.44
+2026-03-23,https://www.example.com/shop/tents/,buy tent online,16,76,2.1
+2026-03-23,https://www.example.com/shop/tents/,pinequill tents,11,60,2.39
+2026-03-23,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,119,1.62
+2026-03-23,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,69,2.05
+2026-03-23,https://www.example.com/,pinequill,44,139,1.02
+2026-03-23,https://www.example.com/,pinequill outdoor,26,85,1.11
+2026-03-23,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,119,4.2
+2026-03-23,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,86,4.7
+2026-03-24,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,106,6.28
+2026-03-24,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,66,6.43
+2026-03-24,https://www.example.com/shop/tents/,buy tent online,16,68,1.86
+2026-03-24,https://www.example.com/shop/tents/,pinequill tents,13,57,1.99
+2026-03-24,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,139,2.02
+2026-03-24,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,81,1.58
+2026-03-24,https://www.example.com/,pinequill,35,129,1.46
+2026-03-24,https://www.example.com/,pinequill outdoor,24,73,0.95
+2026-03-24,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,107,4.28
+2026-03-24,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,81,4.22
+2026-03-25,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,105,6.04
+2026-03-25,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,80,6.37
+2026-03-25,https://www.example.com/shop/tents/,buy tent online,16,80,2.2
+2026-03-25,https://www.example.com/shop/tents/,pinequill tents,13,61,2.15
+2026-03-25,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,107,1.68
+2026-03-25,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,88,1.9
+2026-03-25,https://www.example.com/,pinequill,31,109,1.28
+2026-03-25,https://www.example.com/,pinequill outdoor,17,63,1.49
+2026-03-25,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,117,4.42
+2026-03-25,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,76,4.13
+2026-03-26,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,125,6.07
+2026-03-26,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,68,6.38
+2026-03-26,https://www.example.com/shop/tents/,buy tent online,16,72,1.97
+2026-03-26,https://www.example.com/shop/tents/,pinequill tents,13,60,1.95
+2026-03-26,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,109,1.83
+2026-03-26,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,66,2.04
+2026-03-26,https://www.example.com/,pinequill,47,143,0.92
+2026-03-26,https://www.example.com/,pinequill outdoor,21,74,1.35
+2026-03-26,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,114,4.66
+2026-03-26,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,75,4.21
+2026-03-27,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,123,6.29
+2026-03-27,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,71,6.29
+2026-03-27,https://www.example.com/shop/tents/,buy tent online,21,98,2.11
+2026-03-27,https://www.example.com/shop/tents/,pinequill tents,11,55,2.31
+2026-03-27,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,129,1.81
+2026-03-27,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,12,89,1.6
+2026-03-27,https://www.example.com/,pinequill,43,133,1.0
+2026-03-27,https://www.example.com/,pinequill outdoor,25,78,1.04
+2026-03-27,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,117,4.56
+2026-03-27,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,84,4.57
+2026-03-28,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,107,6.19
+2026-03-28,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,67,6.25
+2026-03-28,https://www.example.com/shop/tents/,buy tent online,21,90,1.82
+2026-03-28,https://www.example.com/shop/tents/,pinequill tents,12,59,2.23
+2026-03-28,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,123,2.02
+2026-03-28,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,65,1.59
+2026-03-28,https://www.example.com/,pinequill,29,97,1.2
+2026-03-28,https://www.example.com/,pinequill outdoor,22,73,1.17
+2026-03-28,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,109,4.58
+2026-03-28,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,62,4.64
+2026-03-29,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,123,6.23
+2026-03-29,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,84,6.04
+2026-03-29,https://www.example.com/shop/tents/,buy tent online,17,79,1.99
+2026-03-29,https://www.example.com/shop/tents/,pinequill tents,10,47,1.99
+2026-03-29,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,16,126,1.82
+2026-03-29,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,68,1.85
+2026-03-29,https://www.example.com/,pinequill,28,100,1.39
+2026-03-29,https://www.example.com/,pinequill outdoor,20,65,1.05
+2026-03-29,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,104,4.51
+2026-03-29,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,85,4.57
+2026-03-30,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,4,99,6.15
+2026-03-30,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,71,6.03
+2026-03-30,https://www.example.com/shop/tents/,buy tent online,26,113,1.83
+2026-03-30,https://www.example.com/shop/tents/,pinequill tents,12,59,2.26
+2026-03-30,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,20,143,1.59
+2026-03-30,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,74,1.95
+2026-03-30,https://www.example.com/,pinequill,31,98,1.04
+2026-03-30,https://www.example.com/,pinequill outdoor,28,87,0.98
+2026-03-30,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,115,4.28
+2026-03-30,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,73,4.15
+2026-03-31,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,4,98,6.5
+2026-03-31,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,83,6.34
+2026-03-31,https://www.example.com/shop/tents/,buy tent online,19,86,1.95
+2026-03-31,https://www.example.com/shop/tents/,pinequill tents,14,62,1.95
+2026-03-31,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,118,2.06
+2026-03-31,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,71,1.7
+2026-03-31,https://www.example.com/,pinequill,41,143,1.27
+2026-03-31,https://www.example.com/,pinequill outdoor,18,61,1.14
+2026-03-31,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,127,4.14
+2026-03-31,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,70,4.52
+2026-04-01,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,137,6.25
+2026-04-01,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,87,6.18
+2026-04-01,https://www.example.com/shop/tents/,buy tent online,19,95,2.31
+2026-04-01,https://www.example.com/shop/tents/,pinequill tents,12,59,2.27
+2026-04-01,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,106,1.71
+2026-04-01,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,66,1.83
+2026-04-01,https://www.example.com/,pinequill,33,104,1.02
+2026-04-01,https://www.example.com/,pinequill outdoor,20,66,1.18
+2026-04-01,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,111,4.37
+2026-04-01,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,90,4.51
+2026-04-02,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,7,137,6.02
+2026-04-02,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,71,5.94
+2026-04-02,https://www.example.com/shop/tents/,buy tent online,24,109,2.02
+2026-04-02,https://www.example.com/shop/tents/,pinequill tents,14,58,1.81
+2026-04-02,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,105,1.66
+2026-04-02,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,72,2.05
+2026-04-02,https://www.example.com/,pinequill,41,130,1.06
+2026-04-02,https://www.example.com/,pinequill outdoor,23,71,0.99
+2026-04-02,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,141,4.32
+2026-04-02,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,83,4.53
+2026-04-03,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,7,140,5.91
+2026-04-03,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,70,6.13
+2026-04-03,https://www.example.com/shop/tents/,buy tent online,17,86,2.33
+2026-04-03,https://www.example.com/shop/tents/,pinequill tents,12,61,2.26
+2026-04-03,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,121,1.53
+2026-04-03,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,72,1.64
+2026-04-03,https://www.example.com/,pinequill,31,98,0.99
+2026-04-03,https://www.example.com/,pinequill outdoor,26,78,0.92
+2026-04-03,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,111,4.35
+2026-04-03,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,76,4.18
+2026-04-04,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,130,6.06
+2026-04-04,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,82,6.3
+2026-04-04,https://www.example.com/shop/tents/,buy tent online,21,91,1.92
+2026-04-04,https://www.example.com/shop/tents/,pinequill tents,12,60,2.23
+2026-04-04,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,115,1.73
+2026-04-04,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,12,86,1.64
+2026-04-04,https://www.example.com/,pinequill,34,110,1.11
+2026-04-04,https://www.example.com/,pinequill outdoor,22,66,0.92
+2026-04-04,https://www.example.com/reviews/best-budget-tents/,best budget tent,8,97,4.48
+2026-04-04,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,77,4.59
+2026-04-05,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,7,143,6.08
+2026-04-05,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,80,6.45
+2026-04-05,https://www.example.com/shop/tents/,buy tent online,19,95,2.21
+2026-04-05,https://www.example.com/shop/tents/,pinequill tents,14,72,2.37
+2026-04-05,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,19,138,1.64
+2026-04-05,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,79,1.55
+2026-04-05,https://www.example.com/,pinequill,36,117,1.14
+2026-04-05,https://www.example.com/,pinequill outdoor,19,62,1.13
+2026-04-05,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,112,4.4
+2026-04-05,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,68,4.2
+2026-04-06,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,115,6.19
+2026-04-06,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,65,6.3
+2026-04-06,https://www.example.com/shop/tents/,buy tent online,23,99,1.86
+2026-04-06,https://www.example.com/shop/tents/,pinequill tents,14,64,2.05
+2026-04-06,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,13,103,1.85
+2026-04-06,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,81,1.83
+2026-04-06,https://www.example.com/,pinequill,43,130,0.91
+2026-04-06,https://www.example.com/,pinequill outdoor,22,72,1.12
+2026-04-06,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,99,4.34
+2026-04-06,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,62,4.4
+2026-04-07,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,124,6.18
+2026-04-07,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,70,6.05
+2026-04-07,https://www.example.com/shop/tents/,buy tent online,20,90,2.01
+2026-04-07,https://www.example.com/shop/tents/,pinequill tents,17,81,2.14
+2026-04-07,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,109,1.9
+2026-04-07,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,66,1.78
+2026-04-07,https://www.example.com/,pinequill,34,126,1.47
+2026-04-07,https://www.example.com/,pinequill outdoor,21,71,1.25
+2026-04-07,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,141,4.56
+2026-04-07,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,79,4.47
+2026-04-08,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,116,6.15
+2026-04-08,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,68,6.4
+2026-04-08,https://www.example.com/shop/tents/,buy tent online,28,130,2.03
+2026-04-08,https://www.example.com/shop/tents/,pinequill tents,19,82,1.82
+2026-04-08,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,13,103,1.8
+2026-04-08,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,69,1.72
+2026-04-08,https://www.example.com/,pinequill,46,143,0.99
+2026-04-08,https://www.example.com/,pinequill outdoor,21,66,1.04
+2026-04-08,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,129,4.24
+2026-04-08,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,60,4.43
+2026-04-09,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,115,6.04
+2026-04-09,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,75,6.29
+2026-04-09,https://www.example.com/shop/tents/,buy tent online,24,116,2.17
+2026-04-09,https://www.example.com/shop/tents/,pinequill tents,14,73,2.3
+2026-04-09,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,19,143,1.7
+2026-04-09,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,70,2.03
+2026-04-09,https://www.example.com/,pinequill,31,111,1.33
+2026-04-09,https://www.example.com/,pinequill outdoor,23,81,1.31
+2026-04-09,https://www.example.com/reviews/best-budget-tents/,best budget tent,12,142,4.59
+2026-04-09,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,65,4.47
+2026-04-10,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,120,6.24
+2026-04-10,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,71,6.07
+2026-04-10,https://www.example.com/shop/tents/,buy tent online,27,127,2.12
+2026-04-10,https://www.example.com/shop/tents/,pinequill tents,14,64,1.95
+2026-04-10,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,16,112,1.61
+2026-04-10,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,75,1.58
+2026-04-10,https://www.example.com/,pinequill,32,99,0.94
+2026-04-10,https://www.example.com/,pinequill outdoor,18,63,1.32
+2026-04-10,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,101,4.37
+2026-04-10,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,83,4.39
+2026-04-11,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,4,104,6.42
+2026-04-11,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,86,5.93
+2026-04-11,https://www.example.com/shop/tents/,buy tent online,22,104,2.1
+2026-04-11,https://www.example.com/shop/tents/,pinequill tents,17,81,2.04
+2026-04-11,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,18,130,1.65
+2026-04-11,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,81,1.7
+2026-04-11,https://www.example.com/,pinequill,31,112,1.36
+2026-04-11,https://www.example.com/,pinequill outdoor,23,85,1.4
+2026-04-11,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,123,4.35
+2026-04-11,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,81,4.47
+2026-04-12,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,136,6.38
+2026-04-12,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,64,6.13
+2026-04-12,https://www.example.com/shop/tents/,buy tent online,28,125,1.94
+2026-04-12,https://www.example.com/shop/tents/,pinequill tents,15,64,1.81
+2026-04-12,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,124,2.06
+2026-04-12,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,13,89,1.58
+2026-04-12,https://www.example.com/,pinequill,39,129,1.15
+2026-04-12,https://www.example.com/,pinequill outdoor,24,79,1.14
+2026-04-12,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,141,4.69
+2026-04-12,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,61,4.53
+2026-04-13,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,102,5.93
+2026-04-13,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,69,6.34
+2026-04-13,https://www.example.com/shop/tents/,buy tent online,32,141,1.87
+2026-04-13,https://www.example.com/shop/tents/,pinequill tents,16,68,1.82
+2026-04-13,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,16,122,1.79
+2026-04-13,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,71,1.69
+2026-04-13,https://www.example.com/,pinequill,37,134,1.4
+2026-04-13,https://www.example.com/,pinequill outdoor,21,69,1.14
+2026-04-13,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,126,4.56
+2026-04-13,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,89,4.33
+2026-04-14,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,129,6.23
+2026-04-14,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,84,5.99
+2026-04-14,https://www.example.com/shop/tents/,buy tent online,24,102,1.86
+2026-04-14,https://www.example.com/shop/tents/,pinequill tents,19,87,1.95
+2026-04-14,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,119,1.57
+2026-04-14,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,70,1.51
+2026-04-14,https://www.example.com/,pinequill,40,123,0.99
+2026-04-14,https://www.example.com/,pinequill outdoor,25,79,1.06
+2026-04-14,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,107,4.39
+2026-04-14,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,71,4.26
+2026-04-15,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,98,5.94
+2026-04-15,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,87,6.09
+2026-04-15,https://www.example.com/shop/tents/,buy tent online,22,99,1.91
+2026-04-15,https://www.example.com/shop/tents/,pinequill tents,14,74,2.4
+2026-04-15,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,13,106,2.02
+2026-04-15,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,75,1.75
+2026-04-15,https://www.example.com/,pinequill,41,135,1.14
+2026-04-15,https://www.example.com/,pinequill outdoor,18,62,1.23
+2026-04-15,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,128,4.47
+2026-04-15,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,68,4.66
+2026-04-16,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,138,6.5
+2026-04-16,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,73,6.4
+2026-04-16,https://www.example.com/shop/tents/,buy tent online,29,130,1.91
+2026-04-16,https://www.example.com/shop/tents/,pinequill tents,14,60,1.9
+2026-04-16,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,102,1.54
+2026-04-16,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,71,1.95
+2026-04-16,https://www.example.com/,pinequill,33,111,1.21
+2026-04-16,https://www.example.com/,pinequill outdoor,19,60,1.03
+2026-04-16,https://www.example.com/reviews/best-budget-tents/,best budget tent,14,142,4.11
+2026-04-16,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,76,4.59
+2026-04-17,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,134,6.34
+2026-04-17,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,72,6.38
+2026-04-17,https://www.example.com/shop/tents/,buy tent online,27,135,2.26
+2026-04-17,https://www.example.com/shop/tents/,pinequill tents,21,89,1.86
+2026-04-17,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,19,142,1.74
+2026-04-17,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,81,1.65
+2026-04-17,https://www.example.com/,pinequill,46,140,0.91
+2026-04-17,https://www.example.com/,pinequill outdoor,24,77,1.04
+2026-04-17,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,115,4.32
+2026-04-17,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,80,4.59
+2026-04-18,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,114,6.28
+2026-04-18,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,71,6.07
+2026-04-18,https://www.example.com/shop/tents/,buy tent online,30,138,1.99
+2026-04-18,https://www.example.com/shop/tents/,pinequill tents,14,63,2.0
+2026-04-18,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,18,132,1.63
+2026-04-18,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,82,1.83
+2026-04-18,https://www.example.com/,pinequill,41,129,1.01
+2026-04-18,https://www.example.com/,pinequill outdoor,20,63,0.99
+2026-04-18,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,113,4.36
+2026-04-18,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,60,4.4
+2026-04-19,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,115,6.09
+2026-04-19,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,76,6.47
+2026-04-19,https://www.example.com/shop/tents/,buy tent online,20,106,2.33
+2026-04-19,https://www.example.com/shop/tents/,pinequill tents,14,70,2.25
+2026-04-19,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,12,101,2.09
+2026-04-19,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,73,2.08
+2026-04-19,https://www.example.com/,pinequill,32,107,1.14
+2026-04-19,https://www.example.com/,pinequill outdoor,26,81,1.01
+2026-04-19,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,109,4.51
+2026-04-19,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,88,4.29
+2026-04-20,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,105,6.11
+2026-04-20,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,90,5.99
+2026-04-20,https://www.example.com/shop/tents/,buy tent online,27,126,2.03
+2026-04-20,https://www.example.com/shop/tents/,pinequill tents,18,79,1.93
+2026-04-20,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,15,126,2.03
+2026-04-20,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,86,1.88
+2026-04-20,https://www.example.com/,pinequill,35,120,1.24
+2026-04-20,https://www.example.com/,pinequill outdoor,17,63,1.4
+2026-04-20,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,129,4.37
+2026-04-20,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,80,4.35
+2026-04-21,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,114,6.04
+2026-04-21,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,78,6.24
+2026-04-21,https://www.example.com/shop/tents/,buy tent online,28,121,1.82
+2026-04-21,https://www.example.com/shop/tents/,pinequill tents,17,79,2.07
+2026-04-21,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,16,124,1.86
+2026-04-21,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,12,88,1.59
+2026-04-21,https://www.example.com/,pinequill,31,118,1.5
+2026-04-21,https://www.example.com/,pinequill outdoor,25,82,1.09
+2026-04-21,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,131,4.69
+2026-04-21,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,72,4.62
+2026-04-22,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,4,102,6.49
+2026-04-22,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,75,6.04
+2026-04-22,https://www.example.com/shop/tents/,buy tent online,28,136,2.19
+2026-04-22,https://www.example.com/shop/tents/,pinequill tents,17,88,2.3
+2026-04-22,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,134,1.81
+2026-04-22,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,13,90,1.54
+2026-04-22,https://www.example.com/,pinequill,39,138,1.33
+2026-04-22,https://www.example.com/,pinequill outdoor,19,68,1.38
+2026-04-22,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,118,4.42
+2026-04-22,https://www.example.com/reviews/best-budget-tents/,cheap tents,8,86,4.22
+2026-04-23,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,109,6.29
+2026-04-23,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,62,6.23
+2026-04-23,https://www.example.com/shop/tents/,buy tent online,28,134,2.09
+2026-04-23,https://www.example.com/shop/tents/,pinequill tents,13,67,2.28
+2026-04-23,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,17,137,1.96
+2026-04-23,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,9,76,2.04
+2026-04-23,https://www.example.com/,pinequill,43,134,0.99
+2026-04-23,https://www.example.com/,pinequill outdoor,23,71,0.96
+2026-04-23,https://www.example.com/reviews/best-budget-tents/,best budget tent,9,98,4.31
+2026-04-23,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,86,4.6
+2026-04-24,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,102,6.01
+2026-04-24,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,72,6.41
+2026-04-24,https://www.example.com/shop/tents/,buy tent online,24,126,2.34
+2026-04-24,https://www.example.com/shop/tents/,pinequill tents,12,62,2.39
+2026-04-24,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,13,106,1.88
+2026-04-24,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,11,86,1.94
+2026-04-24,https://www.example.com/,pinequill,30,105,1.3
+2026-04-24,https://www.example.com/,pinequill outdoor,24,73,0.91
+2026-04-24,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,112,4.29
+2026-04-24,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,79,4.27
+2026-04-25,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,125,6.32
+2026-04-25,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,65,5.98
+2026-04-25,https://www.example.com/shop/tents/,buy tent online,27,129,2.08
+2026-04-25,https://www.example.com/shop/tents/,pinequill tents,15,64,1.87
+2026-04-25,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,18,141,1.87
+2026-04-25,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,71,1.62
+2026-04-25,https://www.example.com/,pinequill,41,144,1.31
+2026-04-25,https://www.example.com/,pinequill outdoor,25,82,1.12
+2026-04-25,https://www.example.com/reviews/best-budget-tents/,best budget tent,10,111,4.34
+2026-04-25,https://www.example.com/reviews/best-budget-tents/,cheap tents,5,64,4.48
+2026-04-26,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,116,6.39
+2026-04-26,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,72,6.17
+2026-04-26,https://www.example.com/shop/tents/,buy tent online,23,120,2.36
+2026-04-26,https://www.example.com/shop/tents/,pinequill tents,14,70,2.22
+2026-04-26,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,107,1.85
+2026-04-26,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,69,2.02
+2026-04-26,https://www.example.com/,pinequill,30,110,1.41
+2026-04-26,https://www.example.com/,pinequill outdoor,24,80,1.17
+2026-04-26,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,141,4.33
+2026-04-26,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,82,4.46
+2026-04-27,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,6,118,5.94
+2026-04-27,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,73,6.07
+2026-04-27,https://www.example.com/shop/tents/,buy tent online,22,117,2.37
+2026-04-27,https://www.example.com/shop/tents/,pinequill tents,14,69,2.22
+2026-04-27,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,18,128,1.65
+2026-04-27,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,72,1.58
+2026-04-27,https://www.example.com/,pinequill,44,139,1.05
+2026-04-27,https://www.example.com/,pinequill outdoor,22,73,1.1
+2026-04-27,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,135,4.61
+2026-04-27,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,78,4.43
+2026-04-28,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,4,101,6.44
+2026-04-28,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,63,6.12
+2026-04-28,https://www.example.com/shop/tents/,buy tent online,23,114,2.23
+2026-04-28,https://www.example.com/shop/tents/,pinequill tents,17,80,2.01
+2026-04-28,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,16,139,2.07
+2026-04-28,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,61,1.88
+2026-04-28,https://www.example.com/,pinequill,36,119,1.12
+2026-04-28,https://www.example.com/,pinequill outdoor,23,74,1.09
+2026-04-28,https://www.example.com/reviews/best-budget-tents/,best budget tent,11,128,4.46
+2026-04-28,https://www.example.com/reviews/best-budget-tents/,cheap tents,7,89,4.69
+2026-04-29,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,7,144,6.14
+2026-04-29,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,4,85,6.29
+2026-04-29,https://www.example.com/shop/tents/,buy tent online,24,130,2.4
+2026-04-29,https://www.example.com/shop/tents/,pinequill tents,13,62,2.08
+2026-04-29,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,14,115,1.89
+2026-04-29,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,8,67,2.09
+2026-04-29,https://www.example.com/,pinequill,32,106,1.12
+2026-04-29,https://www.example.com/,pinequill outdoor,19,64,1.14
+2026-04-29,https://www.example.com/reviews/best-budget-tents/,best budget tent,13,132,4.15
+2026-04-29,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,65,4.49
+2026-04-30,https://www.example.com/guides/how-to-pick-a-tent/,how to pick a tent,5,126,6.35
+2026-04-30,https://www.example.com/guides/how-to-pick-a-tent/,tent buying guide,3,68,6.39
+2026-04-30,https://www.example.com/shop/tents/,buy tent online,26,131,2.27
+2026-04-30,https://www.example.com/shop/tents/,pinequill tents,14,64,2.08
+2026-04-30,https://www.example.com/blog/what-is-a-footprint/,what is a tent footprint,12,97,2.02
+2026-04-30,https://www.example.com/blog/what-is-a-footprint/,tent footprint meaning,10,88,2.04
+2026-04-30,https://www.example.com/,pinequill,30,97,1.11
+2026-04-30,https://www.example.com/,pinequill outdoor,22,76,1.22
+2026-04-30,https://www.example.com/reviews/best-budget-tents/,best budget tent,8,101,4.57
+2026-04-30,https://www.example.com/reviews/best-budget-tents/,cheap tents,6,69,4.4
